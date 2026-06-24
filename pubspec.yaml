@@ -1,0 +1,50 @@
+name: andry_prestamos
+description: Sistema de control de prestamos tipo SAN para Andry Prestamos.
+publish_to: 'none'
+version: 5.0.0+5
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  intl: ^0.20.2
+  share_plus: ^10.1.4
+  url_launcher: ^6.2.2
+
+  # Impresion termica Bluetooth
+  print_bluetooth_thermal: ^1.1.0
+  esc_pos_utils_plus: ^2.0.4
+
+  # Permisos en Android 12+
+  permission_handler: ^12.0.0
+
+  # Generacion de PDF
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+  # Import/Export JSON
+  file_picker: ^8.1.2
+
+  # Supabase - Auth + Cloud Sync
+  supabase_flutter: ^2.5.0
+
+  # Connectivity - detectar red
+  connectivity_plus: ^6.0.3
+
+  # Shared preferences - guardar sesion localmente
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

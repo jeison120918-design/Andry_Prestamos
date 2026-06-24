@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FIX: el launch_background es lo que el sistema Android muestra ANTES
+  de que Flutter inicie. Si la app se quedaba en pantalla blanca, era
+  porque la primera capa estaba en blanco. Ahora usa el verde oscuro
+  de la marca, así nunca se ve "rota".
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launchBackground" />
+</layer-list>

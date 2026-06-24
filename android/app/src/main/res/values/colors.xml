@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B5E20</color>
+    <!-- Fondo verde oscuro de la marca, usado por launch_background -->
+    <color name="launchBackground">#0D1F12</color>
+</resources>

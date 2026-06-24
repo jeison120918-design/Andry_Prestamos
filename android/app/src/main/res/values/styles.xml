@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      FIX: usar fondo verde oscuro como windowBackground por defecto.
+      Cuando Flutter aún no ha pintado nada, el usuario ve este color
+      en lugar de blanco — evita la sensación de "app trabada".
+    -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/launchBackground</item>
+    </style>
+</resources>
